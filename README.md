@@ -2,6 +2,9 @@
 
 # Kültürel Hegemonya ve İktidar (`kulturel-hegemonya-ve-iktidar`)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > *"Hakikat yalnızca kılıçla değil; zihinlerin inşası, dilin muhafazası ve kültürün ihyasıyla korunur."*
 
 > *"Hikmet, müminin yitik malıdır; onu nerede bulursa almaya en layık olan odur."*  
